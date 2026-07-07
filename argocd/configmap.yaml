@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fishst1k-argocd-public
+  namespace: fishst1k-public-demo
+data:
+  source: argocd-public
+  note: "Synced from fishst1k-gitops-public/argocd via a public (no-credential) ArgoCD repo."
